@@ -1,0 +1,49 @@
+{
+  "cli": {
+    "version": "16.17.4"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      }
+    },
+    "preview": {
+      "distribution": "internal"
+    },
+    "production": {
+      "env": {
+        "EXPO_PUBLIC_BACKEND_URL": "https://partridge-badly.vibecode.run",
+        "EXPO_PUBLIC_VIBECODE_OPENAI_API_KEY": "sk-proj-anielepohng9eing5Ol6Phex3oin9geg-n0tr3al",
+        "EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_b3JpZW50ZWQtaGVycmluZy04MC5jbGVyay5hY2NvdW50cy5kZXYk",
+        "EXPO_PUBLIC_CLERK_AFTER_SIGN_UP_URL": "/onboarding-wallet",
+        "EXPO_PUBLIC_CLERK_AFTER_SIGN_IN_URL": "/(tabs)",
+        "EXPO_PUBLIC_GOOGLE_CLIENT_ID": "798083611217-7oslabjcr76gdifljkhnsbn72sbglono.apps.googleusercontent.com",
+        "EXPO_PUBLIC_TWITTER_CLIENT_ID": "Z0d6M3BMSVI5MUpXM2w4RnBmYkg6MTpjaQ",
+        "BACKEND_URL": "https://partridge-badly.vibecode.run",
+        "EXPO_PUBLIC_VIBECODE_GOOGLE_API_KEY": "UeHoh2oot2IWe6ooW4Oofahd6waebeiw-n0tr3al",
+        "EXPO_PUBLIC_VIBECODE_GROK_API_KEY": "xai-ahDi8ofei1Em2chaichoac2Beehi8thu-n0tr3al",
+        "EXPO_PUBLIC_VIBECODE_BACKEND_URL": "https://partridge-badly.vibecode.run",
+        "EXPO_PUBLIC_VIBECODE_ANTHROPIC_API_KEY": "sk-ant-api03-gu2gohc4sha1Thohpeep7ro9vie1ikai-n0tr3al",
+        "EXPO_PUBLIC_VIBECODE_ELEVENLABS_API_KEY": "elevenlabs-api-key-oa9Shahx4Zi4oof2bei5kee9nee7eeng-n0tr3al",
+        "EXPO_PUBLIC_CLERK_SIGN_IN_URL": "/sign-in",
+        "EXPO_PUBLIC_CLERK_SIGN_UP_URL": "/sign-up"
+      },
+      "ios": {
+        "distribution": "store"
+      },
+      "android": {
+        "distribution": "store"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "ascAppId": "6757795333"
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+diff --git a/node_modules/@clerk/shared/authorization/index.js b/authorization/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..3fbf050f089b836a4ef4fa655c825ac3e9a8b007
+--- /dev/null
++++ b/authorization/index.js
+@@ -0,0 +1 @@
++module.exports = require("./../dist/runtime/authorization.js");
+diff --git a/node_modules/@clerk/shared/browser/index.js b/browser/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..48a83059cf2019a9bc2781836e296625b3246f27
+--- /dev/null
++++ b/browser/index.js
+@@ -0,0 +1 @@
++module.exports = require("./../dist/runtime/browser.js");
+diff --git a/node_modules/@clerk/shared/clerkEventBus/index.js b/clerkEventBus/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..960ab979624ef139f53eb2e67c09e5c94798e02a
+--- /dev/null
++++ b/clerkEventBus/index.js
+@@ -0,0 +1 @@
++module.exports = require("./../dist/runtime/clerkEventBus.js");
+diff --git a/node_modules/@clerk/shared/deprecated/index.js b/deprecated/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..860ed76346e0463229fa4598230c09ff32f84507
+--- /dev/null
++++ b/deprecated/index.js
+@@ -0,0 +1 @@
++module.exports = require("./../dist/runtime/deprecated.js");
+diff --git a/node_modules/@clerk/shared/deriveState/index.js b/deriveState/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..51c118093d6fb69d89c1e0a8a00c89efed3e5ae9
+--- /dev/null
++++ b/deriveState/index.js
+@@ -0,0 +1 @@
++module.exports = require("./../dist/runtime/deriveState.js");
+diff --git a/node_modules/@clerk/shared/error/index.js b/error/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..09e569c07833314fd6017a6e96010ac90220b289
+--- /dev/null
++++ b/error/index.js
+@@ -0,0 +1 @@
++module.exports = require("./../dist/runtime/error.js");
+diff --git a/node_modules/@clerk/shared/keys/index.js b/keys/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..9c55adc9abd5babc0a8a34ad53dc3c7e5750c74b
+--- /dev/null
++++ b/keys/index.js
+@@ -0,0 +1 @@
++module.exports = require("./../dist/runtime/keys.js");
+diff --git a/node_modules/@clerk/shared/loadClerkJsScript/index.js b/loadClerkJsScript/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..e269763be69e89a29be276a084ac4bf351c284da
+--- /dev/null
++++ b/loadClerkJsScript/index.js
+@@ -0,0 +1 @@
++module.exports = require("./../dist/runtime/loadClerkJsScript.js");
+diff --git a/node_modules/@clerk/shared/object/index.js b/object/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..dae4b61071ef030c570eb01cb98fa0cecb55d728
+--- /dev/null
++++ b/object/index.js
+@@ -0,0 +1 @@
++module.exports = require("./../dist/runtime/object.js");
+diff --git a/node_modules/@clerk/shared/react/index.js b/react/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..c91ecd47a8d52b8eeea9424df4a0b0dfd2f86ede
+--- /dev/null
++++ b/react/index.js
+@@ -0,0 +1 @@
++module.exports = require("./../dist/runtime/react/index.js");
+diff --git a/node_modules/@clerk/shared/telemetry/index.js b/telemetry/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..b27acca499ca22f0aa26067aa6bcd88b88b1f2d0
+--- /dev/null
++++ b/telemetry/index.js
+@@ -0,0 +1 @@
++module.exports = require("./../dist/runtime/telemetry.js");
+diff --git a/node_modules/@clerk/shared/utils/index.js b/utils/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..16cf2001f17d6cdda350af28b2b6428e67892802
+--- /dev/null
++++ b/utils/index.js
+@@ -0,0 +1 @@
++module.exports = require("./../dist/runtime/utils/index.js");

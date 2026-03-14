@@ -1,0 +1,14 @@
+diff --git a/node_modules/@clerk/clerk-react/errors/index.js b/errors/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..4ef4cab062f425e2d407fab6d9c123c293328423
+--- /dev/null
++++ b/errors/index.js
+@@ -0,0 +1 @@
++module.exports = require("../dist/errors.js");
+diff --git a/node_modules/@clerk/clerk-react/internal/index.js b/internal/index.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..d098e1e225abb3b868af010748d10041bfdb7099
+--- /dev/null
++++ b/internal/index.js
+@@ -0,0 +1 @@
++module.exports = require("../dist/internal.js");
